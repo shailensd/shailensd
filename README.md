@@ -1,6 +1,6 @@
 # Hi, I'm Shailen Sutradhar 👋
 
-🎓 **MS in Software Engineering (Data Science specialization)** at San Jose State University  
+🎓 **MS in Software Engineering** at San Jose State University  
 📍 Based in San Jose, CA | 💼 Open to Software Engineering internships and full-time opportunities  
 
 ---
