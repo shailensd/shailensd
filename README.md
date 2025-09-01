@@ -22,9 +22,9 @@
 ---
 
 ## 📌 Featured Projects
-- **[Quiz Master](#)** – AI-powered quiz generation platform using React, TypeScript, AWS, and LLMs.  
-- **[Candidate Recommendation Engine](#)** – ML + LLM-based web app to match resumes with job descriptions.  
-- **[Alien Invasion](#)** – 2D arcade shooter game in Python (Pygame) with CI/CD pipelines and Azure deployment.  
+- **[Quiz Master](https://github.com/shailensd/QuizMaster)** – AI-powered quiz generation platform using React, TypeScript, AWS, and LLMs.  
+- **[Candidate Recommendation Engine](https://github.com/shailensd/candidate-recommendation-engine)** – ML + LLM-based web app to match resumes with job descriptions.  
+- **[Alien Invasion](https://github.com/shailensd/alien-invasion)** – 2D arcade shooter game in Python (Pygame) with CI/CD pipelines and Azure deployment.  
 - **[E-Commerce Analytics](#)** – SQL-based business insights from Google BigQuery with optimized queries.  
 
 ---
@@ -39,7 +39,7 @@
 ## 📫 Let's Connect
 - **Email:** shailen0441@gmail.com  
 - **LinkedIn:** [linkedin.com/in/shailen-sutradhar](https://www.linkedin.com/in/shailen-sutradhar)  
-- **GitHub:** [github.com/shailensutradhar](https://github.com/shailensutradhar)  
+- **GitHub:** [github.com/shailensutradhar](https://github.com/shailensd)  
 
 ---
 ⭐️ *Always open to collaborating on interesting projects or discussing new opportunities!*
