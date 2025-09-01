@@ -30,8 +30,7 @@
 ---
 
 ## 🎯 Current Focus
-- Advancing skills in **Machine Learning, LLMs, and Scalable Software Systems**  
-- Preparing for **Big Tech interviews** (DSA, System Design, Projects)  
+- Advancing skills in **Machine Learning, LLMs, and Scalable Software Systems**   
 - Exploring **Data-driven applications** that merge AI and software engineering  
 
 ---
@@ -39,7 +38,7 @@
 ## 📫 Let's Connect
 - **Email:** shailen0441@gmail.com  
 - **LinkedIn:** [linkedin.com/in/shailen-sutradhar](https://www.linkedin.com/in/shailen-sutradhar)  
-- **GitHub:** [github.com/shailensutradhar](https://github.com/shailensd)  
+- **GitHub:** [github.com/shailensd](https://github.com/shailensd)  
 
 ---
 ⭐️ *Always open to collaborating on interesting projects or discussing new opportunities!*
