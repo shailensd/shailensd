@@ -16,9 +16,9 @@ Software engineer working across **backend, full-stack and applied AI**. I'm fin
 | Project | What it is | Stack |
 |---|---|---|
 | [**FinDoc Intelligence**](https://github.com/shailensd/financial-qa) | RAG system over SEC 10-K/10-Q filings that cites where each number came from. Planner, Executor, Critic agent pipeline with hybrid dense + sparse retrieval. | Python, FastAPI, React, LangGraph, PostgreSQL, ChromaDB |
-| [**Togetherly**](https://github.com/shailensd/together-ly) ([live](https://together-ly-frontend.vercel.app/)) | Real-time chat and video platform with channels, invitations and calls. | React, Node.js, Express, MongoDB, Stream, Clerk |
-| [**Candidate Recommendation Engine**](https://github.com/shailensd/candidate-recommendation-engine) ([live](https://candidaterecommender2025.streamlit.app/)) | Ranks resumes against a job description and explains each match. | Python, Streamlit, Sentence Transformers, Gemini |
-| [**ThinkPad**](https://github.com/shailensd/think-pad) ([live](https://think-pad-rq42.onrender.com/)) | MERN notes app with API rate limiting on Upstash Redis. | React, Node.js, MongoDB, Redis |
+| [**Togetherly**](https://github.com/shailensd/together-ly) | Real-time chat and video platform with channels, invitations and calls. | React, Node.js, Express, MongoDB, Stream, Clerk |
+| [**Candidate Recommendation Engine**](https://github.com/shailensd/candidate-recommendation-engine) | Ranks resumes against a job description and explains each match. | Python, Streamlit, Sentence Transformers, Gemini |
+| [**ThinkPad**](https://github.com/shailensd/think-pad) | MERN notes app with API rate limiting on Upstash Redis. | React, Node.js, MongoDB, Redis |
 | [**Quiz Master**](https://github.com/shailensd/QuizMaster) | Generates quizzes from uploaded documents with Gemini. | React, TypeScript, AWS, Firebase |
 
 ## Tech I use
