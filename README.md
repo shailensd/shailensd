@@ -15,19 +15,18 @@ Software engineer working across **backend, full-stack and applied AI**. I'm fin
 ## Featured projects
 | Project | What it is | Stack |
 |---|---|---|
-| [**FinDoc Intelligence**](https://github.com/shailensd/financial-qa) | RAG system over SEC 10-K/10-Q filings that cites where each number came from. Planner, Executor, Critic agent pipeline with hybrid dense + sparse retrieval. | Python, FastAPI, React, LangGraph, PostgreSQL, ChromaDB |
-| [**Togetherly**](https://github.com/shailensd/together-ly) | Real-time chat and video platform with channels, invitations and calls. | React, Node.js, Express, MongoDB, Stream, Clerk |
-| [**Candidate Recommendation Engine**](https://github.com/shailensd/candidate-recommendation-engine) | Ranks resumes against a job description and explains each match. | Python, Streamlit, Sentence Transformers, Gemini |
-| [**ThinkPad**](https://github.com/shailensd/think-pad) | MERN notes app with API rate limiting on Upstash Redis. | React, Node.js, MongoDB, Redis |
+| [**FinDoc Intelligence**](https://github.com/shailensd/financial-qa) | RAG system over SEC filings you upload, with cited numbers. Planner, Executor, Critic agent, hybrid pgvector + full-text retrieval, model routing with failover, 362 tests in CI. | Python, FastAPI, React, LangGraph, PostgreSQL/pgvector, LiteLLM, Clerk |
+| [**Togetherly Squads**](https://github.com/shailensd/together-ly) | Invite-only teams with deadlines, chat, ringing calls and a read-only MCP server so everyone's AI tools share the same context. 177 tests. | React, Node.js, Express, MongoDB, Stream, Clerk, MCP, Inngest |
+| [**ThinkPad**](https://github.com/shailensd/think-pad) | "Eat That Frog" planner with ABCDE ranking, a Pomodoro timer, private accounts and Redis rate limiting. [Live demo](https://think-pad-rq42.onrender.com/) | React, Node.js, MongoDB, Upstash Redis, JWT |
 | [**Quiz Master**](https://github.com/shailensd/QuizMaster) | Generates quizzes from uploaded documents with Gemini. | React, TypeScript, AWS, Firebase |
 
 ## Tech I use
 **Languages:** Java, Python, TypeScript/JavaScript, Kotlin, C/C++, SQL
-**Backend:** Spring Boot, WebFlux, FastAPI, Node.js, Express, REST, GraphQL
+**Backend:** Spring Boot, WebFlux, FastAPI, Node.js, Express, REST, GraphQL, MCP
 **Frontend & mobile:** React, Next.js, Tailwind CSS, Android SDK
-**Data:** PostgreSQL, MySQL, MongoDB, SQLite, Redis, ChromaDB
-**AI:** LangGraph agents, RAG, hybrid retrieval, Sentence Transformers, Gemini and Llama APIs
-**Cloud & delivery:** AWS, GCP, Azure, Docker, Kubernetes, GitHub Actions
+**Data:** PostgreSQL, MySQL, MongoDB, SQLite, Redis, pgvector
+**AI:** LangGraph agents, RAG, hybrid retrieval, LiteLLM routing, Sentence Transformers, Gemini and Llama APIs
+**Cloud & delivery:** AWS, GCP, Azure, Docker, Kubernetes, GitHub Actions, Vercel, Render
 **Testing:** JUnit, Mockito, WireMock, pytest, Cypress, SonarQube
 
 ## Right now
