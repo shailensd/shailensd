@@ -16,7 +16,8 @@ Software engineer working across **backend, full-stack and applied AI**. I'm fin
 | Project | What it is | Stack |
 |---|---|---|
 | [**FinDoc Intelligence**](https://github.com/shailensd/financial-qa) | RAG system over SEC filings you upload, with cited numbers. Planner, Executor, Critic agent, hybrid pgvector + full-text retrieval, model routing with failover, 362 tests in CI. | Python, FastAPI, React, LangGraph, PostgreSQL/pgvector, LiteLLM, Clerk |
-| [**Togetherly Squads**](https://github.com/shailensd/together-ly) | Invite-only teams with deadlines, chat, ringing calls and a read-only MCP server so everyone's AI tools share the same context. 177 tests. | React, Node.js, Express, MongoDB, Stream, Clerk, MCP, Inngest |
+| [**Togetherly Squads**](https://github.com/shailensd/together-ly) | Invite-only teams with deadlines, chat, ringing calls and a read-only MCP server so everyone's AI tools share the same context. 177 tests. [Live demo](https://together-ly-frontend.vercel.app/) | React, Node.js, Express, MongoDB, Stream, Clerk, MCP, Inngest |
+| [**Candidate Recommendation Engine**](https://github.com/shailensd/candidate-recommendation-engine) | Ranks resumes against a job description and explains each match. [Live demo](https://candidaterecommender2025.streamlit.app/) | Python, Streamlit, Sentence Transformers, Gemini |
 | [**ThinkPad**](https://github.com/shailensd/think-pad) | "Eat That Frog" planner with ABCDE ranking, a Pomodoro timer, private accounts and Redis rate limiting. [Live demo](https://think-pad-rq42.onrender.com/) | React, Node.js, MongoDB, Upstash Redis, JWT |
 | [**Quiz Master**](https://github.com/shailensd/QuizMaster) | Generates quizzes from uploaded documents with Gemini. | React, TypeScript, AWS, Firebase |
 
